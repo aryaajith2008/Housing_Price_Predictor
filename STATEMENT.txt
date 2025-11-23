@@ -1,0 +1,24 @@
+PROBLEM
+
+To reliably estimate a house's market price using only its size. This project proves that the core straight-line prediction math can be built entirely from scratch (without using large external libraries) to ensure complete mastery of the underlying statistical process.
+
+SCOPE OF THE PROJECT
+
+The project scope is limited to these core tasks:
+Simple Linear Regression : The only statistical method used is the simplest straight-line guessing rule.
+One Predictor: The program only uses house size to predict the price. No other factors are considered.
+Manual Math Implementation: All calculations for finding the best straight line are coded by you using pure Python formulas. No external, pre-built math libraries are allowed.
+Modular Structure: The code must be cleanly divided into five separate files for organization.
+Basic I/O: The system takes text input and provides a text output.
+
+TARGET USERS
+
+Students/Learners: People who want a simple example to learn the core prediction math without complicated libraries.
+Hiring Managers: People who need to check that you understand the math and can write clean, organized code.
+Other Developers: People who need to quickly review the code because it is neat and easy to read.
+
+HIGH LEVEL FEATURES
+
+Manual Math: The program calculates the straight-line rule (OLS) itself, without using external math libraries.
+Clean Design: The code is built using a five-file, modular structure for easy reading and maintenance.
+Simple Guessing: It takes the user's size input and instantly gives back the estimated price.
